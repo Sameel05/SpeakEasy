@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SpeakEasy - AI Assisted Communication Board</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1 id="title">🗣️ SpeakEasy</h1>
+
+        <p class="subtitle" id="subtitle">
+            Helping users communicate easily through speech and visual cues
+        </p>
+
+        <!-- Language Toggle -->
+
+        <div class="language-toggle">
+
+            <button onclick="setLanguage('en')">
+                🇬🇧 English
+            </button>
+
+            <button onclick="setLanguage('ml')">
+                🇮🇳 മലയാളം
+            </button>
+
+        </div>
+
+        <!-- Categories -->
+
+        <div class="categories">
+
+            <button id="needsBtn"
+                    onclick="showCategory('needs')">
+
+                Basic Needs
+
+            </button>
+
+            <button id="emotionsBtn"
+                    onclick="showCategory('emotions')">
+
+                Emotions
+
+            </button>
+
+            <button id="medicalBtn"
+                    onclick="showCategory('medical')">
+
+                Medical
+
+            </button>
+
+            <button id="socialBtn"
+                    onclick="showCategory('social')">
+
+                Social
+
+            </button>
+
+        </div>
+
+        <!-- Phrase Cards -->
+
+        <div id="phraseBoard" class="board">
+
+        </div>
+
+        <!-- Emergency -->
+
+        <div class="emergency-container">
+
+            <button id="emergencyBtn"
+                    class="emergency-btn"
+                    onclick="emergencyAlert()">
+
+                🚨 EMERGENCY
+
+            </button>
+
+        </div>
+
+        <!-- Output -->
+
+        <div id="output">
+
+            Select a phrase
+
+        </div>
+
+        <!-- Suggestions -->
+
+        <div id="suggestions">
+
+        </div>
+
+    </div>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+
+</body>
+
+</html>
